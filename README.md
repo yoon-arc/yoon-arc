@@ -10,7 +10,7 @@
 <br/>
 <br/>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yoon-arc&show_icons=true" alt="Yoon's GitHub stats" />
+  <img src="./profile-stats/stats.svg" alt="Yoon's GitHub stats" />
 </p>
 <p align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Yoon's 3D contribution graph" />
