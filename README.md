@@ -12,6 +12,9 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=yoon-arc&show_icons=true" alt="Yoon's GitHub stats" />
 </p>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Yoon's 3D contribution graph" />
+</p>
 <h3 align="center">🛠 Tech Stack | 사용하는 기술 🛠</h3>
 <div align="center">
   <img src="https://img.shields.io/badge/react-20232a.svg?style=for-the-badge&logo=react&logoColor=61DAFB" />&nbsp
