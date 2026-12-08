@@ -9,17 +9,6 @@
 </p>
 <br/>
 <br/>
-<p align="center">
-  <img src="./profile-stats/stats.svg" alt="Yoon's GitHub stats" />
-</p>
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Yoon's 3D contribution graph" />
-</p>
-<p align="center">
-  <a href="https://solved.ac/yoooon0718">
-    <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=yoooon0718" alt="Yoon's solved.ac tier" />
-  </a>
-</p>
 <h3 align="center">🛠 Tech Stack | 사용하는 기술 🛠</h3>
 <div align="center">
   <img src="https://img.shields.io/badge/react-20232a.svg?style=for-the-badge&logo=react&logoColor=61DAFB" />&nbsp
@@ -80,4 +69,14 @@
   </a>
 </div>
 
+<br>
 
+<p align="center">
+  <img src="./profile-stats/stats.svg" alt="Yoon's GitHub stats" height="170" />
+  <a href="https://solved.ac/yoooon0718">
+    <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=yoooon0718" alt="Yoon's solved.ac tier" height="170" />
+  </a>
+</p>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Yoon's 3D contribution graph" />
+</p>
